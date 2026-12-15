@@ -9,8 +9,8 @@ mixed cmd(string args) {
   string ip_string, port_string;
   int d1, d2, d3, d4;
 
-  if (sscanf(args, "%s %s", ip_string, port_string) != 2) {
-    this_object()->help();
+  if (!args || sscanf(args, "%s %s", ip_string, port_string) != 2) {
+    write(GetHelp());
     return 1;
   }
 
