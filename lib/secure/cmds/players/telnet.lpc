@@ -5,6 +5,8 @@ inherit LIB_DAEMON;
 
 mapping NamesMap = ([]);
 
+string GetHelp();
+
 mixed cmd(string args) {
   string ip_string, port_string;
   int d1, d2, d3, d4;
